@@ -1,5 +1,5 @@
 const TRANSFORMERS_MODULE = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/transformers.min.js";
-const MODEL_ID = "onnx-community/GLM-OCR-ONNX";
+const MODEL_ID = "onnx-community/Florence-2-base-ft";
 
 let recognizerPromise = null;
 
